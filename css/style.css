@@ -1,12 +1,12 @@
 /* CSS Variables for Easy Customization */
 :root {
-  --primary-color: #6366f1;
-  --primary-dark: #4f46e5;
+  --primary-color: #0ea5e9;
+  --primary-dark: #0284c7;
   --text-color: #1f2937;
   --text-light: #6b7280;
   --bg-color: #ffffff;
   --bg-light: #f3f4f6;
-  --gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  --gradient: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%);
   --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   --transition: all 0.3s ease;
 }
