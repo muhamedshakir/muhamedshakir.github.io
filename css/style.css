@@ -535,3 +535,7 @@ section {
 .skills .section-title {
   color: #ffffff;
 }
+
+.hero-image img {
+  filter: none;
+}
