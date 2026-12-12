@@ -434,10 +434,16 @@ section {
 
 /* ===== Color accents ===== */
 
-/* Blue: icons and links */
-.skill-category h3 i,
-.info-item i,
-.contact-item i {
+/* Blue: the main color */
+.highlight {
+  color: var(--blue);
+}
+
+.section-title {
+  color: var(--blue);
+}
+
+.logo {
   color: var(--blue);
 }
 
@@ -446,46 +452,54 @@ section {
   color: var(--blue);
 }
 
+.skill-category h3,
+.project-info h3 {
+  color: var(--blue);
+}
+
+.skill-category h3 i,
+.info-item i,
+.contact-item i,
+.social-links a {
+  color: var(--blue);
+}
+
 .project-links a {
   color: var(--blue);
   border-color: var(--blue);
 }
 
-.project-links a:hover {
-  color: var(--green);
-  border-color: var(--green);
-}
-
-/* Brown: small text details */
-.tagline {
-  color: var(--brown);
-}
-
-.project-tech span {
-  color: var(--brown);
-}
-
-.skill-tag {
-  border-color: var(--brown);
-}
-
-/* Dark green: buttons and borders */
 .btn {
-  border-color: var(--green);
+  border-color: var(--blue);
 }
 
 .btn-primary {
-  background: var(--green);
+  background: var(--blue);
   color: #ffffff;
 }
 
 .btn-primary:hover {
   background: #ffffff;
-  color: var(--green);
+  color: var(--blue);
 }
 
+.contact-item {
+  border-color: var(--blue);
+}
+
+.contact-item:hover {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+.contact-item:hover i {
+  color: #ffffff;
+}
+
+/* Green: second color */
 .btn-secondary {
   color: var(--green);
+  border-color: var(--green);
 }
 
 .btn-secondary:hover {
@@ -497,23 +511,21 @@ section {
   border-color: var(--green);
 }
 
-.contact-item {
+.skill-tag {
   border-color: var(--green);
 }
 
-.contact-item:hover {
-  background: var(--green);
-  color: #ffffff;
-}
-
-.contact-item:hover i {
-  color: #ffffff;
+.project-links a:hover {
+  color: var(--green);
+  border-color: var(--green);
 }
 
 .footer {
   border-top: 2px solid var(--green);
 }
 
-.social-links a {
-  color: var(--blue);
+/* Brown: smallest touch */
+.tagline,
+.project-tech span {
+  color: var(--brown);
 }
