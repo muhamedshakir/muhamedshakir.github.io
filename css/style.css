@@ -54,7 +54,6 @@ a {
 .logo {
   font-size: 1rem;
   font-weight: 600;
-  letter-spacing: 0.25em;
   text-transform: uppercase;
   text-decoration: none;
   color: #000000;
@@ -69,7 +68,6 @@ a {
 .nav-links a {
   font-size: 0.72rem;
   font-weight: 400;
-  letter-spacing: 0.15em;
   text-transform: uppercase;
   text-decoration: none;
   color: #000000;
@@ -99,7 +97,6 @@ a {
   font-size: 3.2rem;
   font-weight: 300;
   line-height: 1.15;
-  letter-spacing: -0.02em;
   margin-bottom: 1.5rem;
 }
 
@@ -110,7 +107,6 @@ a {
 
 .tagline {
   font-size: 0.75rem;
-  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--text-light);
   margin-bottom: 1rem;
@@ -141,7 +137,6 @@ a {
   padding: 0.95rem 2.25rem;
   font-size: 0.72rem;
   font-weight: 400;
-  letter-spacing: 0.18em;
   text-transform: uppercase;
   text-decoration: none;
   border: 1px solid #000000;
@@ -177,7 +172,6 @@ section {
 .section-title {
   font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.3em;
   text-transform: uppercase;
   text-align: center;
   margin-bottom: 4.5rem;
@@ -234,7 +228,6 @@ section {
 .skill-category h3 {
   font-size: 0.8rem;
   font-weight: 500;
-  letter-spacing: 0.18em;
   text-transform: uppercase;
   margin-bottom: 1.5rem;
 }
@@ -292,7 +285,6 @@ section {
 .project-info h3 {
   font-size: 0.9rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -305,7 +297,6 @@ section {
 .project-tech span {
   display: inline-block;
   font-size: 0.7rem;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-light);
   margin-right: 1rem;
@@ -319,7 +310,6 @@ section {
 
 .project-links a {
   font-size: 0.72rem;
-  letter-spacing: 0.15em;
   text-transform: uppercase;
   text-decoration: none;
   border-bottom: 1px solid #000000;
@@ -356,7 +346,6 @@ section {
   background: #ffffff;
   border: 1px solid #000000;
   font-size: 0.78rem;
-  letter-spacing: 0.1em;
   text-decoration: none;
   color: #000000;
   transition: var(--transition);
@@ -375,7 +364,6 @@ section {
   padding: 2rem 8%;
   border-top: 1px solid var(--line);
   font-size: 0.75rem;
-  letter-spacing: 0.08em;
   color: var(--text-light);
 }
 
