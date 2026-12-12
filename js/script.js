@@ -15,14 +15,4 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
-// Navbar Background Change on Scroll
-const navbar = document.querySelector('.navbar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 100) {
-    navbar.style.background = 'rgba(0, 0, 0, 0.98)';
-  } else {
-    navbar.style.background = 'rgba(0, 0, 0, 0.9)';
-  }
-});
-
 console.log('Portfolio loaded successfully!');
