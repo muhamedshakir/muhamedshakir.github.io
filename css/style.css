@@ -130,7 +130,6 @@ a {
   width: 320px;
   height: 420px;
   object-fit: cover;
-  filter: grayscale(100%);
   background: var(--bg-light);
 }
 
