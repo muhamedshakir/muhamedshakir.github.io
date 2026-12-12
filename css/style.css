@@ -552,3 +552,24 @@ section {
     height: 200px;
   }
 }
+
+/* Coming soon */
+.coming-soon {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid var(--line);
+}
+
+.coming-soon-title {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+
+.coming-soon-text {
+  color: var(--text-light);
+}
