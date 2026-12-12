@@ -361,3 +361,44 @@ section {
     margin: 0 0.5rem;
   }
 }
+
+/* Dark text inside white cards */
+.skill-category,
+.project-card,
+.contact-item {
+  color: #111111;
+}
+
+.skill-category h3,
+.project-info h3 {
+  color: #111111;
+}
+
+.skill-tag {
+  background: #e5e5e5;
+  color: #111111;
+}
+
+.project-info p {
+  color: #555555;
+}
+
+.project-tech span {
+  background: #e5e5e5;
+  color: #111111;
+}
+
+.project-links a,
+.skill-category h3 i,
+.contact-item i {
+  color: #111111;
+}
+
+.contact-item {
+  color: #111111;
+}
+
+.contact-item:hover,
+.contact-item:hover i {
+  color: #555555;
+}
