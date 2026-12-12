@@ -573,3 +573,8 @@ section {
 .coming-soon-text {
   color: var(--text-light);
 }
+
+.logo {
+  font-size: 1rem;
+  font-weight: 500;
+}
